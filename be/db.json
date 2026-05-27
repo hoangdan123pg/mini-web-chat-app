@@ -1,0 +1,303 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Alice",
+      "email": "alice@example.com",
+      "password": "a123456",
+      "friends": [
+        2,
+        3
+      ],
+      "avatarColor": "#ec4899"
+    },
+    {
+      "id": "2",
+      "name": "Bob",
+      "email": "bob@example.com",
+      "password": "a123456",
+      "friends": [
+        1,
+        4
+      ],
+      "avatarColor": "#3b82f6"
+    },
+    {
+      "id": "3",
+      "name": "Charlie",
+      "email": "charlie@example.com",
+      "password": "a123456",
+      "friends": [
+        1,
+        4
+      ],
+      "avatarColor": "#10b981"
+    },
+    {
+      "id": "4",
+      "name": "David",
+      "email": "david@example.com",
+      "password": "a123456",
+      "friends": [
+        2,
+        3
+      ],
+      "avatarColor": "#f59e0b"
+    }
+  ],
+  "messages": [
+    {
+      "id": "1",
+      "fromId": 1,
+      "toId": 2,
+      "content": "Chào Bob! Cậu có đó không?",
+      "timestamp": "2026-05-21T09:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "fromId": 2,
+      "toId": 1,
+      "content": "Chào Alice! Tớ có, cậu khoẻ không?",
+      "timestamp": "2026-05-21T09:01:00.000Z"
+    },
+    {
+      "id": "3",
+      "fromId": 1,
+      "toId": 2,
+      "content": "Tớ khoẻ! Tớ đang học lập trình WebSockets và Express đây.",
+      "timestamp": "2026-05-21T09:02:00.000Z"
+    },
+    {
+      "id": "4",
+      "fromId": 2,
+      "toId": 1,
+      "content": "Tuyệt vời quá! WebSockets giúp chat realtime siêu mượt luôn.",
+      "timestamp": "2026-05-21T09:03:00.000Z"
+    },
+    {
+      "id": "5",
+      "fromId": 2,
+      "toId": 1,
+      "content": "cac",
+      "timestamp": "2026-05-21T09:15:09.911Z"
+    },
+    {
+      "fromId": 1,
+      "toId": 2,
+      "content": "alo",
+      "timestamp": "2026-05-26T04:57:55.678Z",
+      "id": "uNphm58dllI"
+    },
+    {
+      "fromId": 1,
+      "toId": 2,
+      "content": "blo",
+      "timestamp": "2026-05-26T04:58:53.176Z",
+      "id": "R7W1rNmNGHI"
+    },
+    {
+      "fromId": 2,
+      "toId": 1,
+      "content": "clpo",
+      "timestamp": "2026-05-26T04:59:03.526Z",
+      "id": "jjWFRnsUt5w"
+    },
+    {
+      "fromId": 1,
+      "toId": 2,
+      "content": "alo",
+      "timestamp": "2026-05-26T06:13:19.752Z",
+      "id": "nwnvyHY4DWA"
+    },
+    {
+      "fromId": 1,
+      "toId": 2,
+      "content": "lần 1",
+      "timestamp": "2026-05-26T06:14:12.793Z",
+      "id": "CQhdG-SPmjM"
+    },
+    {
+      "fromId": 1,
+      "toId": 2,
+      "content": "lần 2 test",
+      "timestamp": "2026-05-26T06:16:28.960Z",
+      "id": "XbFsC1N1834"
+    },
+    {
+      "fromId": 1,
+      "toId": 2,
+      "content": "lần 3 test",
+      "timestamp": "2026-05-26T06:21:15.932Z",
+      "id": "VBnYQobW7Mo"
+    },
+    {
+      "fromId": 1,
+      "toId": 2,
+      "content": "abcd",
+      "timestamp": "2026-05-26T06:22:13.396Z",
+      "id": "0n39TJd9ZZE"
+    },
+    {
+      "fromId": 1,
+      "toId": 2,
+      "content": "lần 4 test",
+      "timestamp": "2026-05-26T06:34:14.984Z",
+      "id": "Eu8O-PW7KQQ"
+    },
+    {
+      "fromId": 1,
+      "toId": 2,
+      "content": "abcd",
+      "timestamp": "2026-05-26T06:35:58.980Z",
+      "id": "QjNAdy8QhYU"
+    },
+    {
+      "fromId": 1,
+      "toId": 2,
+      "content": "def",
+      "timestamp": "2026-05-26T06:41:25.628Z",
+      "id": "pDJ45PWOlSI"
+    },
+    {
+      "fromId": 2,
+      "toId": 1,
+      "content": "dsd",
+      "timestamp": "2026-05-26T06:41:39.524Z",
+      "id": "2BQkRKJtcb4"
+    },
+    {
+      "fromId": 1,
+      "toId": 2,
+      "content": "bcd",
+      "timestamp": "2026-05-26T06:41:58.523Z",
+      "id": "FQQajl6VWqw"
+    },
+    {
+      "fromId": 1,
+      "toId": 2,
+      "content": "cái j",
+      "timestamp": "2026-05-26T06:42:45.029Z",
+      "id": "jAjrfGFAG7I"
+    },
+    {
+      "fromId": 1,
+      "toId": 2,
+      "content": "hả",
+      "timestamp": "2026-05-26T06:43:40.010Z",
+      "id": "1YJStO7WlRI"
+    },
+    {
+      "fromId": 2,
+      "toId": 1,
+      "content": "?",
+      "timestamp": "2026-05-26T06:43:44.258Z",
+      "id": "uXRZEBl1iXY"
+    },
+    {
+      "fromId": 1,
+      "toId": 2,
+      "content": "?",
+      "timestamp": "2026-05-26T06:44:30.644Z",
+      "id": "-jjQsnYxNG0"
+    },
+    {
+      "fromId": 1,
+      "toId": 2,
+      "content": "?",
+      "timestamp": "2026-05-26T06:44:50.251Z",
+      "id": "gxXUsWE03eI"
+    },
+    {
+      "fromId": 1,
+      "toId": 2,
+      "content": "????",
+      "timestamp": "2026-05-26T06:45:38.284Z",
+      "id": "HUG3bN4DXuM"
+    },
+    {
+      "fromId": 2,
+      "toId": 1,
+      "content": "??",
+      "timestamp": "2026-05-26T06:46:16.209Z",
+      "id": "cc9wcehm5ZI"
+    },
+    {
+      "fromId": 1,
+      "toId": 2,
+      "content": "?",
+      "timestamp": "2026-05-26T06:47:08.276Z",
+      "id": "OleCHFY6JWE"
+    },
+    {
+      "fromId": 1,
+      "toId": 2,
+      "content": "a",
+      "timestamp": "2026-05-26T06:47:59.772Z",
+      "id": "WYFpg3qTA40"
+    },
+    {
+      "fromId": 2,
+      "toId": 1,
+      "content": "???",
+      "timestamp": "2026-05-26T06:48:02.408Z",
+      "id": "AsUXhTCerdc"
+    },
+    {
+      "fromId": 1,
+      "toId": 2,
+      "content": "m=?",
+      "timestamp": "2026-05-26T06:48:08.340Z",
+      "id": "O_FZ-WuRmwU"
+    },
+    {
+      "fromId": 2,
+      "toId": 1,
+      "content": "âcsdccsdcsdc",
+      "timestamp": "2026-05-26T06:48:12.138Z",
+      "id": "eSAbcJQSAwQ"
+    },
+    {
+      "fromId": 2,
+      "toId": 1,
+      "content": "hhhhhh",
+      "timestamp": "2026-05-26T08:22:19.760Z",
+      "id": "rpsv5_9KWJY"
+    },
+    {
+      "fromId": 2,
+      "toId": 1,
+      "content": "abcd",
+      "timestamp": "2026-05-27T07:19:16.941Z",
+      "id": "U1S71OT_yVA"
+    },
+    {
+      "fromId": 1,
+      "toId": 2,
+      "content": "đecgdư",
+      "timestamp": "2026-05-27T07:19:22.356Z",
+      "id": "VtL-jlRH8XU"
+    },
+    {
+      "fromId": 2,
+      "toId": 1,
+      "content": "???",
+      "timestamp": "2026-05-27T07:19:26.041Z",
+      "id": "A4l88LsKqEY"
+    },
+    {
+      "fromId": 1,
+      "toId": 2,
+      "content": "abcd",
+      "timestamp": "2026-05-27T07:23:15.914Z",
+      "id": "15DRQu03s7M"
+    },
+    {
+      "fromId": 2,
+      "toId": 1,
+      "content": "acd",
+      "timestamp": "2026-05-27T07:23:20.048Z",
+      "id": "THFzu2OF9jY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
